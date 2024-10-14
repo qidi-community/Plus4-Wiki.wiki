@@ -10,7 +10,7 @@ of the Qidi Plus4 3D printer.
 
 ## Issues and Possible Fixes
 
-### [PLA/PETG Heat-creep clogging](./content/nozzle-clogging-tips)
+### [PLA/PETG Heat-creep clogging](https://github.com/qidi-community/Plus4-Wiki/wiki/PLA-and-PETG-Heat-Creep-Clogging)
 
 ### [Chamber Heater Issue](./content/chamber-heater-issue)
 
