@@ -1,5 +1,3 @@
-# PLA/PETG Heat Creep Clogging
-
 ## The Issue and suspected causes
 
 This is unfortunately a semi-common issue that is affecting the first batch of Qidi Plus 4 printers.
