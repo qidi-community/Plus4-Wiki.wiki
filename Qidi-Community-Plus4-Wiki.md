@@ -76,6 +76,11 @@ of the Qidi Plus4 3D printer.
 
 ### [Lubing Idler Bearings](https://drive.google.com/file/d/1_KHpMQJNxle0u21L5dIt-LYLbkvVnGiD/view)
 
+### [Rod Sloth](https://makerworld.com/en/models/120092#profileId-316102) - For cleaning Z-axis Lead Screws. Note: Download the 10mm version. 
+
+![image](https://github.com/user-attachments/assets/280e3a24-a376-414b-9fd4-00ef9aaa95e7)
+
+
 
 ## Hardware Fixes
 
