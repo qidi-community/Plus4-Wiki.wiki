@@ -1,6 +1,6 @@
 # Qidi Community Plus4 Wiki
 
-* ### [Official Qidi Wiki](Qidi Plus 4 Wiki/Support Page](https://wiki.qidi3d.com/en/PLUS4)
+* ### [Official Qidi Plus 4 Wiki](https://wiki.qidi3d.com/en/PLUS4)
 * ### Issues and Possible Fixes
   * [PLA/PETG Heat-creep clogging](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/nozzle-clogging-tips)
   * [Chamber Heater Issue](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-issue)
