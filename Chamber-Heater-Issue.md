@@ -1,5 +1,3 @@
-# Chamber Heater Issue
-
 ## Description
 
 This problem only affects **prints taller than 268mm** when printing with materials that require the chamber heater to be enabled.
