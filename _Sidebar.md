@@ -1,7 +1,6 @@
 # Qidi Community Plus4 Wiki
 
-* ### Official Qidi Wiki
-  * [Qidi Plus 4 Wiki/Support Page](https://wiki.qidi3d.com/en/PLUS4)
+* ### [Official Qidi Wiki](Qidi Plus 4 Wiki/Support Page](https://wiki.qidi3d.com/en/PLUS4)
 * ### Issues and Possible Fixes
   * [PLA/PETG Heat-creep clogging](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/nozzle-clogging-tips)
   * [Chamber Heater Issue](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-issue)
@@ -11,8 +10,7 @@
   * [Adaptive Main Board Cooling configuration](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/adaptive-main-board-cooling)
   * [Making Z-Offset Permanent](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/making-z-offset-permanent)
   * [Enabling KAMP Purge Line](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/kamp-purging)
-* ### Orca Slicer Configuration
-  * [Orca Slicer Settings](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/orca-slicer-settings)
+* ### [Orca Slicer Configuration](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/orca-slicer-settings)
 
 * ### [Printable Models](https://github.com/qidi-community/Plus4-Wiki/wiki/Printable-Models)
 
