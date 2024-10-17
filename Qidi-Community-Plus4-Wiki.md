@@ -78,7 +78,7 @@ of the Qidi Plus4 3D printer.
 
 ### [Rod Sloth](https://makerworld.com/en/models/120092#profileId-316102) - For cleaning Z-axis Lead Screws. Note: Download the 10mm version. 
 
-![image](https://github.com/user-attachments/assets/280e3a24-a376-414b-9fd4-00ef9aaa95e7)
+![image](https://github.com/user-attachments/assets/61f5c065-71a4-439b-afb9-d9d0a8a9040a)
 
 
 
