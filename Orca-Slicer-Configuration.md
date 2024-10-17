@@ -1,0 +1,1 @@
+[Orca Slicer Settings](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/orca-slicer-settings)
