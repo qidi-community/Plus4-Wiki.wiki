@@ -17,7 +17,7 @@
 * ### Additional Software
   * [Klippain Shake & Tune v4.1.0 - Qidi Plus 4 Compatible Version](https://github.com/qidi-community/ShakeTune-For-Plus4)
 
-* ### Aftermarket Parts
+* ### [Aftermarket Parts](https://github.com/qidi-community/Plus4-Wiki/wiki/Aftermarket-Parts)
 
 * ### Maintenance Tips
   * [Adjusting Belt Tension](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/adjusting-belt-tension)
